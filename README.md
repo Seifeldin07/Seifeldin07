@@ -14,7 +14,8 @@ I build REST APIs and web applications with C# and ASP.NET Core. I care about cl
 
 | Area | Technologies |
 |---|---|
-| Language | C#, LINQ, async/await |
+| Language | C# |
+| C# Concepts | OOP, LINQ, asynchronous programming (async/await), dependency injection |
 | Frameworks | .NET 8 / .NET 9 / .NET 10, ASP.NET Core Web API (REST APIs), ASP.NET Core MVC (Razor) |
 | Data | Entity Framework Core (code-first, migrations, seeding), SQL Server, Redis |
 | Security | ASP.NET Core Identity, JWT authentication, role-based authorization |
